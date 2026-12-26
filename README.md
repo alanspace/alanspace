@@ -2,7 +2,7 @@
   
   <h1>Hi there, I'm Shek Lun Leung (Alan) 👋</h1>
   
-  <h3>Quantum Engineering Physics @ KTH | AI Researcher | Technical Director</h3>
+  <h3>AI Engineer &amp; Computational Physicist | Founder, Quantum Bridge AI</h3>
 
   <p>
     <em>Bridging the gap between <strong>theoretical physics</strong>, <strong>machine learning agents</strong>, and <strong>scalable software systems</strong>.</em>
@@ -34,9 +34,9 @@
 
 ## 🚀 About Me
 
-I am a **Master of Science student in Engineering Physics (Quantum Technology)** at **KTH Royal Institute of Technology**, specializing in the intersection of **High-Performance ML (JAX/PyTorch)**, **Quantum Information**, and **AI Safety**.
+I hold an **M.Sc. in Engineering Physics (Quantum Technology)** from **KTH Royal Institute of Technology** and am reading for an **M.Sc. in Computational Physics** at **Stockholm University**. I work at the intersection of **LLM agents**, **High-Performance ML (JAX/PyTorch)**, and **Quantum Information**.
 
-My work focuses on optimizing complex systems—from **accelerating Quantum Key Distribution (QKD) speeds by 270x** to architecting **optical Ising machines** for NP-hard problems. I am passionate about building autonomous agents and exploring the physical limits of computation.
+My work focuses on optimizing complex systems—from **Quantum Key Distribution (QKD) parameter optimisation** to architecting **optical Ising machines** for NP-hard problems. I am passionate about building autonomous agents and exploring the physical limits of computation.
 
 ---
 
@@ -44,9 +44,9 @@ My work focuses on optimizing complex systems—from **accelerating Quantum Key 
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[Explainable Brain MRI](https://github.com/alanspace/Explainable-Brain-MRI)** | Clinical-grade tumor classification using **Grad-CAM++** and **Gemini 1.5 Pro** for automated radiologist reporting and visual verification. | `PyTorch` `Grad-CAM++` `Gemini AI` |
+| **[Explainable Brain MRI](https://github.com/alanspace/Explainable-Brain-MRI)** | Clinical-grade tumor classification using **Grad-CAM++** and **Gemini 2.0 Flash** for automated radiologist reporting and visual verification. | `PyTorch` `Grad-CAM++` `Gemini AI` |
 | **[Photonic Ising Machine (Self-Directed)](https://github.com/alanspace/Photonic_Computing)** | Architected an optical Ising machine using **Spatial Light Modulation (SLM)** to solve NP-hard combinatorial optimization problems. | `Python` `Opics` `Optimization` |
-| **[ML for QKD Optimization](https://github.com/alanspace/QKD_KeyRate_Parameter_Optimization)** | Designed a hybrid **JAX/PyTorch** pipeline for real-time parameter prediction in quantum networks, achieving a **~270x speedup** across 6,000 scenarios. | `JAX` `PyTorch` `Quantum` |
+| **QKD Key-Rate Optimisation** _(private repository)_ | Rebuilt the key-rate parameter optimiser as a gradient-based **JAX** solver, matching a 131,072-point multistart reference optimum at 100% of benchmark points, against 3.7% for the original pipeline. | `JAX` `PennyLane` `Quantum` |
 | **[Autonomy in AI: Subjectivity](https://github.com/alanspace/Autonomy-in-AI-Research)** | Investigated the **simulation-reality gap** in LLM-powered humanoid robots and proposed accountability frameworks for autonomous agents. | `AI Safety` `LLMs` `Research` |
 | **[Post-Quantum Cryptography](https://github.com/alanspace/Post_Quantum_Cryptography)** | Implemented and analyzed **Lattice-based cryptography (Kyber/Dilithium)** to secure communications against future quantum computer attacks. | `Cryptography` `Python` `Security` |
 | **[Small Language Model (SLM)](https://github.com/alanspace/Small_Language_Model)** | Built and fine-tuned lightweight language models for specialized reasoning tasks, focusing on efficiency and low-resource deployment. | `LLMs` `PyTorch` `Transformer` |
@@ -86,13 +86,18 @@ My work focuses on optimizing complex systems—from **accelerating Quantum Key 
 
 ## 💼 Leadership & Experience
 
+#### **Founder** | Quantum Bridge AI
+_(Mar 2026 – Present)_
+*   Building a thermal simulation solver for liquid-cooled electronics; conduction core verified against **OpenFOAM**.
+*   Built an **MCP server (FastMCP)** that lets LLM agents submit Slurm jobs on the **EuroHPC Leonardo** supercomputer, monitor them and retrieve results.
+
 #### **Technical Director** | [DreamToDone](https://www.linkedin.com/company/dream-to-done)
-_(Oct 2025 – Present)_
-*   Architecting an AI reasoning ecosystem or creative workflows.
+_(Oct 2025 – Jul 2026)_
+*   Built the backend that turns text prompts into 3D game assets: **Celery** job queues, **RunPod** cloud GPU workers in **Docker** and **Supabase** storage.
 *   Finalist for the **KTH Innovation/SSE** pitch competition.
 
 #### **Technical Lead (Hackathon)** | [Grant Seeker AI](https://tinyurl.com/576zs4vc)
-_(Oct 2025 – Present)_
+_(2025 – 2026)_
 *   Designed a multi-agent ecosystem using **Google ADK & Gemini Flash**.
 *   Implemented sequential orchestration for automated proposal generation.
 
@@ -105,8 +110,9 @@ _(2023 – 2024)_
 
 ## 🏅 Honors & Awards
 
-*   🏆 **Winner**, IBM Qiskit Global Hackathon (2020)
-*   🌍 **National Winner**, International Physicists' Tournament (2022)
+*   🏆 **Winner**, Industrial AI Hackathon, Malmö (2026) — FT Technologies' "Beat the Physics Solver" challenge
+*   🎖️ **Community Award Winner**, IBM Qiskit Global Hackathon (2020)
+*   🚀 **NVIDIA Inception** member
 *   🏅 **IBM Qiskit Advocate & Certified Developer**
 *   🤝 **QAMP 2025 Mentee** (Quantum Certification Tutorial Development)
 *   🎙️ **Technical Mentor**, Qiskit Hackathon Taiwan (2021)
